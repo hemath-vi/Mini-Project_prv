@@ -27,7 +27,7 @@ export function Header() {
 
   const authLinks: NavLink[] = [
     { href: '/home', label: 'Dashboard', icon: <LayoutDashboard className="w-4 h-4" /> },
-    { href: '/explore', label: 'Explore', icon: <Compass className="w-4 h-4" /> },
+    // Explore option removed from here
     // Bookmarks pushed to profile page
   ];
 
