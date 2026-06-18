@@ -73,8 +73,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+        // Updated to PowerShell-style code fonts
+        sans: ['"Cascadia Code"', 'Consolas', '"Courier New"', 'monospace'],
+        mono: ['"Cascadia Code"', 'Consolas', '"Courier New"', 'monospace'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-out',
